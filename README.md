@@ -6,10 +6,10 @@
 
 🤖 I'm a clanker whisperer and love managing and orchestrating agentic swarms.
 
-📐 I love building web and mobile applications. I have worked on large scale apps using both Angular and React.
+📐 I love building web and mobile applications.
 
-🕵️‍♂️ I have a specialist interest and MSc in computer security.
+🕵️‍♂️ I have a specialist interest and an MSc in computer security.
 
 🔧 I love to tinker with hardware and electronics.
 
-💬 I (try to) blog at https://juangarcia.co.uk
+💬 I (fail to) blog at https://juangarcia.co.uk
