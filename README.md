@@ -4,7 +4,7 @@
 
 🐍 I’m a Python expert, with years of deep experience.
 
-🤖 I'm manage clankers and love orchestrating agentic swarms.
+🤖 I manage clankers and love orchestrating agentic swarms.
 
 📐 I love building web and mobile applications.
 
